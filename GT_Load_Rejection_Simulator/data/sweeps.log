@@ -1,0 +1,66 @@
+floor 0.12 rate  0.50  Npk 1.0941  flameout 1 trip 0 phimin 0.205
+floor 0.12 rate  0.75  Npk 1.0727  flameout 1 trip 0 phimin 0.203
+floor 0.12 rate  1.00  Npk 1.0612  flameout 1 trip 0 phimin 0.208
+floor 0.12 rate  1.50  Npk 1.0492  flameout 1 trip 0 phimin 0.203
+floor 0.12 rate  2.00  Npk 1.0429  flameout 1 trip 0 phimin 0.201
+floor 0.12 rate  3.00  Npk 1.0366  flameout 1 trip 0 phimin 0.212
+floor 0.12 rate  5.00  Npk 1.0316  flameout 1 trip 0 phimin 0.204
+floor 0.12 rate  8.00  Npk 1.0289  flameout 1 trip 0 phimin 0.201
+floor 0.12 rate 12.00  Npk 1.0279  flameout 1 trip 0 phimin 0.204
+floor 0.15 rate  0.50  Npk 1.0941  flameout 1 trip 0 phimin 0.204
+floor 0.15 rate  0.75  Npk 1.0727  flameout 1 trip 0 phimin 0.200
+floor 0.15 rate  1.00  Npk 1.0614  flameout 1 trip 0 phimin 0.202
+floor 0.15 rate  1.50  Npk 1.0495  flameout 1 trip 0 phimin 0.202
+floor 0.15 rate  2.00  Npk 1.0434  flameout 1 trip 0 phimin 0.201
+floor 0.15 rate  3.00  Npk 1.0372  flameout 1 trip 0 phimin 0.201
+floor 0.15 rate  5.00  Npk 1.0324  flameout 1 trip 0 phimin 0.201
+floor 0.15 rate  8.00  Npk 1.0299  flameout 1 trip 0 phimin 0.200
+floor 0.15 rate 12.00  Npk 1.0288  flameout 1 trip 0 phimin 0.201
+floor 0.18 rate  0.50  Npk 1.0941  flameout 0 trip 0 phimin 0.206
+floor 0.18 rate  0.75  Npk 1.0728  flameout 0 trip 0 phimin 0.210
+floor 0.18 rate  1.00  Npk 1.0616  flameout 0 trip 0 phimin 0.213
+floor 0.18 rate  1.50  Npk 1.0499  flameout 0 trip 0 phimin 0.215
+floor 0.18 rate  2.00  Npk 1.0440  flameout 0 trip 0 phimin 0.216
+floor 0.18 rate  3.00  Npk 1.0380  flameout 0 trip 0 phimin 0.218
+floor 0.18 rate  5.00  Npk 1.0334  flameout 0 trip 0 phimin 0.219
+floor 0.18 rate  8.00  Npk 1.0310  flameout 0 trip 0 phimin 0.219
+floor 0.18 rate 12.00  Npk 1.0300  flameout 0 trip 0 phimin 0.219
+floor 0.22 rate  0.50  Npk 1.0941  flameout 0 trip 0 phimin 0.251
+floor 0.22 rate  0.75  Npk 1.0731  flameout 0 trip 0 phimin 0.256
+floor 0.22 rate  1.00  Npk 1.0622  flameout 0 trip 0 phimin 0.259
+floor 0.22 rate  1.50  Npk 1.0509  flameout 0 trip 0 phimin 0.262
+floor 0.22 rate  2.00  Npk 1.0452  flameout 0 trip 0 phimin 0.263
+floor 0.22 rate  3.00  Npk 1.0395  flameout 0 trip 0 phimin 0.265
+floor 0.22 rate  5.00  Npk 1.0351  flameout 0 trip 0 phimin 0.266
+floor 0.22 rate  8.00  Npk 1.0329  flameout 0 trip 0 phimin 0.266
+floor 0.22 rate 12.00  Npk 1.0320  flameout 0 trip 0 phimin 0.267
+H = 2.000  Npk 1.0992  load 26.42 MW
+H = 3.000  Npk 1.0699  load 26.42 MW
+H = 4.000  Npk 1.0540  load 26.42 MW
+H = 5.000  Npk 1.0440  load 26.42 MW
+H = 6.000  Npk 1.0371  load 26.42 MW
+H = 8.000  Npk 1.0283  load 26.42 MW
+H = 10.000  Npk 1.0228  load 26.42 MW
+droop = 0.020  Npk 1.0440  load 26.42 MW
+droop = 0.030  Npk 1.0440  load 26.42 MW
+droop = 0.040  Npk 1.0440  load 26.42 MW
+droop = 0.050  Npk 1.0440  load 26.42 MW
+droop = 0.060  Npk 1.0440  load 26.42 MW
+T1 = 273.150  Npk 1.0431  load 26.42 MW
+T1 = 283.150  Npk 1.0437  load 26.42 MW
+T1 = 288.150  Npk 1.0440  load 26.42 MW
+T1 = 293.150  Npk 1.0443  load 26.42 MW
+T1 = 303.150  Npk 1.0429  load 25.65 MW
+T1 = 313.150  Npk 1.0391  load 23.91 MW
+T1 = 318.150  Npk 1.0374  load 23.09 MW
+rej_frac = 0.250  Npk 1.0061  load 26.42 MW
+rej_frac = 0.500  Npk 1.0150  load 26.42 MW
+rej_frac = 0.750  Npk 1.0275  load 26.42 MW
+rej_frac = 1.000  Npk 1.0440  load 26.42 MW
+load_frac = 0.250  Npk 1.0065  load 6.61 MW
+load_frac = 0.500  Npk 1.0164  load 13.21 MW
+load_frac = 0.750  Npk 1.0289  load 19.82 MW
+load_frac = 1.000  Npk 1.0440  load 26.42 MW
+fuel = 1.000  Npk 1.0440  load 26.42 MW
+fuel = 2.000  Npk 1.0439  load 26.42 MW
+fuel = 3.000  Npk 1.0433  load 26.42 MW
